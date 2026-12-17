@@ -265,7 +265,7 @@ inline void autoplayTick(PlayLayer* pl, float dt) {
     }
     g.engaged = true;
 
-    const float half = p->m_isMini ? 9.f : 15.f;
+    const float half = p->m_vehicleSize < 1.f ? 9.f : 15.f;
     bool up = p->m_isUpsideDown;
 
     if (p->m_isOnGround) {

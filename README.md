@@ -1,4 +1,4 @@
-# AutoGD v2 (Geode, GD 2.2081)
+# AutoGD v2 (Geode, GD 2.2091)
 
 Auto jugador que predice el futuro del cubo y decide cuando pulsar. Incluye interfaz con pestanas y macros.
 
