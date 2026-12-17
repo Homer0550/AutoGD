@@ -11,9 +11,8 @@ jobs:
       fail-fast: false
       matrix:
         config:
-          - name: iOS
-            os: macos-latest
-            target: iOS
+          - name: Windows
+            os: windows-latest
     name: ${{ matrix.config.name }}
     runs-on: ${{ matrix.config.os }}
     steps:
