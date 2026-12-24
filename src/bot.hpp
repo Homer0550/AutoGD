@@ -130,7 +130,7 @@ inline std::string levelKey(GJGameLevel* lvl) {
 }
 
 inline std::filesystem::path macroPath(GJGameLevel* lvl) {
-    auto dir = Mod::get()->getSaveDir() / "macros";
+    std::filesystem::path dir = std::filesystem::path(Mod::get()->getSaveDir().string()) / "macros";
     std::error_code ec;
     std::filesystem::create_directories(dir, ec);
     return dir / (levelKey(lvl) + ".macro");
